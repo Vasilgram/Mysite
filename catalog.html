@@ -1,0 +1,78 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог товаров</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Меню навигации (одинаковое на всех страницах) -->
+<div class="menu">
+<a href="index.html" class="button">🏠 Главная</a>
+<a href="catalog.html" class="button">📚 Каталог</a>
+<a href="gallery.html" class="button">🖼️ Галерея</a>
+<a href="contacts.html" class="button">✉️ Контакты</a>
+</div>
+
+<div class="container">
+<h1>📚 Наш каталог</h1>
+<p class="subtitle">Выберите то, что вдохновляет именно вас</p>
+
+<!-- Сетка карточек товаров (изображения + списки характеристик) -->
+<div class="catalog-grid">
+<!-- Товар 1 -->
+<div class="product-card">
+<img src="https://placehold.co/400x250/1e2a3a/ffffff?text=Студия+Дизайн" alt="Дизайн-пакет" class="product-img">
+<h3>🎨 Премиум дизайн</h3>
+<ul class="features-list">
+<li>Уникальный стиль</li>
+<li>Адаптивная вёрстка</li>
+<li>2 варианта макета</li>
+</ul>
+<button class="action-btn" onclick="alert('Добавлено в корзину (демо)! С вами свяжутся.')">Заказать от 5000₽</button>
+</div>
+<!-- Товар 2 -->
+<div class="product-card">
+<img src="https://placehold.co/400x250/2c3e50/e67e22?text=SEO+продвижение" alt="SEO-услуги" class="product-img">
+<h3>📈 SEO-продвижение</h3>
+<ul class="features-list">
+<li>Анализ ключей</li>
+<li>Оптимизация контента</li>
+<li>Отчёт каждый месяц</li>
+</ul>
+<button class="action-btn" onclick="alert('Спасибо за интерес! Менеджер проконсультирует по SEO.')">Получить консультацию</button>
+</div>
+<!-- Товар 3 -->
+<div class="product-card">
+<img src="https://placehold.co/400x250/16a085/ffffff?text=Веб+разработка" alt="Разработка сайтов" class="product-img">
+<h3>💻 Landing Page</h3>
+<ul class="features-list">
+<li>Посадочная страница</li>
+<li>Формы захвата</li>
+<li>Быстрый запуск</li>
+</ul>
+<button class="action-btn" onclick="alert('Готовы создать ваш лендинг! Напишите нам в контактах.')">Оставить заявку</button>
+</div>
+</div>
+
+<!-- Таблица с ценами на популярные услуги (дополнительно к спискам) -->
+<h2>📊 Прайс-лист на услуги</h2>
+<table class="price-table">
+<thead>
+<tr><th>Услуга</th><th>Базовая цена</th><th>Срок</th></tr>
+</thead>
+<tbody>
+<tr><td>🌐 Сайт-визитка</td><td>12 000 ₽</td><td>3-4 дня</td></tr>
+<tr><td>🛒 Интернет-магазин</td><td>45 000 ₽</td><td>14 дней</td></tr>
+<tr><td>🎯 Настройка рекламы (Яндекс.Директ)</td><td>8 000 ₽</td><td>7 дней</td></tr>
+</tbody>
+</table>
+
+<!-- Кнопка с alert-действием, как требует методичка -->
+<button class="action-btn secondary" onclick="alert('Весь каталог доступен для заказа! Свяжитесь с нами через страницу Контакты.')">📞 Полный прайс-лист</button>
+</div>
+</body>
+</html>
+```

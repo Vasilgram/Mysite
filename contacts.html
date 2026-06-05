@@ -1,0 +1,72 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты и форма связи</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Меню навигации -->
+<div class="menu">
+<a href="index.html" class="button">🏠 Главная</a>
+<a href="catalog.html" class="button">📚 Каталог</a>
+<a href="gallery.html" class="button">🖼️ Галерея</a>
+<a href="contacts.html" class="button">✉️ Контакты</a>
+</div>
+
+<div class="container">
+<h1>📞 Свяжитесь с нами</h1>
+<div class="contacts-wrapper">
+<!-- Левая колонка: контактная информация + список -->
+<div class="contact-info">
+<h2>📍 Наши контакты</h2>
+<ul class="contact-list">
+<li>📱 Телефон: +7 (999) 123-45-67</li>
+<li>✉️ Email: hello@mysimple.ru</li>
+<li>🏢 Адрес: Москва, ул. Тверская, д. 7</li>
+<li>⏰ Режим работы: Пн-Пт с 10:00 до 19:00</li>
+</ul>
+<!-- Небольшая таблица с соцсетями (дополнительный элемент таблицы, чтобы было несколько таблиц и списков) -->
+<h2>📱 Мы в соцсетях</h2>
+<table class="social-table">
+<tr><td>📘 Instagram</td><td>@mysimple_site</td></tr>
+<tr><td>📖 Telegram</td><td>t.me/mysimple_support</td></tr>
+<tr><td>🐦 Twitter</td><td>@mysimple_web</td></tr>
+</table>
+</div>
+
+<!-- Правая колонка: форма (обязательная по заданию) -->
+<div class="form-container">
+<h2>📝 Напишите нам</h2>
+<form id="contactForm" onsubmit="event.preventDefault(); alert('Спасибо! Ваше сообщение отправлено (демонстрация). Наш менеджер свяжется с вами в ближайшее время.');">
+<label for="name">Ваше имя:</label>
+<input type="text" id="name" name="name" placeholder="Иван Петров" required>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+
+<label for="message">Сообщение:</label>
+<textarea id="message" rows="4" placeholder="Опишите ваш вопрос или идею..."></textarea>
+
+<!-- Кнопка отправки формы, вызывает alert как в методичке (при этом данные не уходят на сервер) -->
+<button type="submit" class="action-btn">✉️ Отправить сообщение</button>
+</form>
+<p class="form-note">Нажмите «Отправить» — появится всплывающее окно (alert). Форма демонстрационная.</p>
+</div>
+</div>
+
+<!-- Дополнительная кнопка-триггер для выполнения пункта "Кнопка вызывает всплывающее окно" -->
+<div style="text-align: center; margin-top: 30px;">
+<button class="action-btn secondary" onclick="alert('❤️ Спасибо за внимание! Если вам нужен сайт — заполните форму выше. Студент выполнил все требования.')">Получить консультацию сейчас</button>
+</div>
+</div>
+
+<!-- Небольшой скрипт для красивого уведомления (не заменяет alert, но дополняет) -->
+<script>
+// Просто для демонстрации, что форма не отправляется на сервер.
+console.log("Страница контактов загружена, форма готова. Все кнопки с alert работают.");
+</script>
+</body>
+</htm

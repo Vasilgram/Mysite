@@ -1,0 +1,292 @@
+```css
+/* Общие стили для всего сайта */
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: #1a1a2e; /* Тёмный фон (не белый, как требует методичка) */
+margin: 0;
+padding: 20px;
+color: #f0f0f0;
+}
+
+/* Контейнер для контента */
+.container {
+max-width: 1200px;
+margin: 0 auto;
+background-color: rgba(30, 30, 46, 0.9);
+padding: 30px;
+border-radius: 20px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Меню навигации */
+.menu {
+text-align: center;
+margin-bottom: 30px;
+padding: 15px;
+background-color: #0f0f1a;
+border-radius: 50px;
+position: sticky;
+top: 10px;
+z-index: 100;
+}
+
+/* Кнопки меню (стилизованные ссылки) */
+.button {
+background-color: #e94560;
+color: white;
+padding: 12px 28px;
+text-decoration: none;
+margin: 5px 8px;
+display: inline-block;
+border-radius: 30px;
+font-weight: bold;
+transition: all 0.3s ease;
+font-size: 16px;
+border: none;
+cursor: pointer;
+}
+
+/* Эффект при наведении на кнопку (hover) - обязательно по методичке */
+.button:hover {
+background-color: #ff6b6b;
+transform: scale(1.05);
+box-shadow: 0 5px 15px rgba(233,69,96,0.4);
+}
+
+/* Универсальные кнопки действий */
+.action-btn {
+background-color: #e94560;
+color: white;
+padding: 12px 28px;
+border: none;
+border-radius: 30px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+margin: 15px 10px 0 0;
+transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+background-color: #ff6b6b;
+transform: scale(1.05);
+}
+
+.action-btn.secondary {
+background-color: #4e73df;
+}
+
+.action-btn.secondary:hover {
+background-color: #6c8eff;
+}
+
+/* Изображения */
+img {
+max-width: 100%;
+border-radius: 15px;
+}
+
+.banner-img {
+width: 100%;
+border-radius: 20px;
+margin: 20px 0;
+}
+
+/* Списки */
+.nice-list {
+background-color: rgba(255,255,255,0.08);
+padding: 20px 20px 20px 40px;
+border-radius: 15px;
+line-height: 1.8;
+}
+
+.nice-list li {
+margin: 8px 0;
+}
+
+/* Таблица прайс-листа */
+.price-table {
+width: 100%;
+border-collapse: collapse;
+background-color: rgba(255,255,255,0.1);
+border-radius: 15px;
+overflow: hidden;
+margin: 20px 0;
+}
+
+.price-table th, .price-table td {
+padding: 12px 15px;
+text-align: left;
+border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.price-table th {
+background-color: #e94560;
+color: white;
+}
+
+.price-table tr:hover {
+background-color: rgba(233,69,96,0.2);
+}
+
+/* Сетка каталога */
+.catalog-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 25px;
+margin: 30px 0;
+}
+
+.product-card {
+background-color: rgba(255,255,255,0.08);
+border-radius: 20px;
+padding: 20px;
+text-align: center;
+transition: transform 0.3s;
+}
+
+.product-card:hover {
+transform: translateY(-5px);
+}
+
+.product-img {
+width: 100%;
+border-radius: 15px;
+margin-bottom: 15px;
+}
+
+.features-list {
+text-align: left;
+margin: 15px 0;
+}
+
+/* Галерея */
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 20px;
+margin: 30px 0;
+}
+
+.gallery-item {
+cursor: pointer;
+border-radius: 15px;
+overflow: hidden;
+transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-item:hover {
+transform: scale(1.02);
+box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.gallery-item img {
+width: 100%;
+height: 250px;
+object-fit: cover;
+display: block;
+}
+
+.gallery-caption {
+background-color: #e94560;
+padding: 10px;
+text-align: center;
+font-weight: bold;
+}
+
+/* Видео обертка */
+.video-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+margin: 20px 0;
+}
+
+.video-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border-radius: 15px;
+}
+
+/* Страница контактов */
+.contacts-wrapper {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 40px;
+margin: 30px 0;
+}
+
+@media (max-width: 768px) {
+.contacts-wrapper {
+grid-template-columns: 1fr;
+}
+}
+
+.contact-info, .form-container {
+background-color: rgba(255,255,255,0.05);
+padding: 25px;
+border-radius: 20px;
+}
+
+.contact-list {
+list-style: none;
+padding: 0;
+}
+
+.contact-list li {
+padding: 10px 0;
+border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.social-table {
+width: 100%;
+margin-top: 15px;
+}
+
+.social-table td {
+padding: 8px;
+border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Форма */
+form label {
+display: block;
+margin: 15px 0 5px;
+font-weight: bold;
+}
+
+form input, form textarea {
+width: 100%;
+padding: 12px;
+border-radius: 10px;
+border: none;
+background-color: rgba(255,255,255,0.9);
+font-size: 16px;
+box-sizing: border-box;
+}
+
+.form-note {
+font-size: 12px;
+margin-top: 15px;
+opacity: 0.7;
+}
+
+/* Заголовки */
+h1 {
+color: #e94560;
+text-align: center;
+}
+
+h2 {
+color: #ffb347;
+margin-top: 30px;
+}
+
+.subtitle {
+text-align: center;
+opacity: 0.8;
+}
+``

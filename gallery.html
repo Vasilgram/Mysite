@@ -1,0 +1,55 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Галерея работ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Меню навигации -->
+<div class="menu">
+<a href="index.html" class="button">🏠 Главная</a>
+<a href="catalog.html" class="button">📚 Каталог</a>
+<a href="gallery.html" class="button">🖼️ Галерея</a>
+<a href="contacts.html" class="button">✉️ Контакты</a>
+</div>
+
+<div class="container">
+<h1>🖼️ Наша галерея проектов</h1>
+<p>Вдохновляйтесь реальными работами — каждая картинка кликабельна (демо-режим).</p>
+
+<!-- Сетка изображений (галерея) -->
+<div class="gallery-grid">
+<div class="gallery-item" onclick="alert('Проект «Фитнес Клуб» — современный дизайн с видео-вставками.')">
+<img src="https://placehold.co/500x400/3498db/ffffff?text=Фитнес+сайт" alt="Фитнес проект">
+<div class="gallery-caption">Фитнес-клуб | Живой пример</div>
+</div>
+<div class="gallery-item" onclick="alert('Интернет-магазин мебели — адаптивная вёрстка + корзина.')">
+<img src="https://placehold.co/500x400/e67e22/ffffff?text=Мебельный+магазин" alt="Магазин мебели">
+<div class="gallery-caption">Мебельный рай | Интернет-магазин</div>
+</div>
+<div class="gallery-item" onclick="alert('Сайт ресторана — бронирование столиков онлайн, меню, галерея блюд.')">
+<img src="https://placehold.co/500x400/2ecc71/ffffff?text=Ресторан" alt="Ресторан">
+<div class="gallery-caption">Ресторан Italian mood</div>
+</div>
+<div class="gallery-item" onclick="alert('Портфолио фотографа — галерея с лайтбокс эффектом.')">
+<img src="https://placehold.co/500x400/9b59b6/ffffff?text=Фотограф" alt="Портфолио фотографа">
+<div class="gallery-caption">Студия Фото | Портфолио</div>
+</div>
+</div>
+
+<!-- Видео (через iframe) – соответствует пункту "Видео или Аудио" -->
+<h2>🎥 Видео-презентация нашего подхода</h2>
+<div class="video-wrapper">
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=1a2b3c" title="YouTube видео пример" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-caption">Короткое видео о том, как мы создаём сайты (демонстрационный ролик)</p>
+
+<!-- Дополнительная кнопка с действием alert (обязательный пункт методички) -->
+<button class="action-btn" onclick="alert('Благодарим за просмотр галереи! Хотите такой же сайт? Напишите нам в контактах!')">📸 Заказать проект как в галерее</button>
+</div>
+</body>
+</html>
+```
